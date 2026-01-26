@@ -63,7 +63,7 @@ subjectsrouter.get("/", async (req, res) => {
             }
         })
     } catch (e) {
-        console.log(`GET sujects error: ${e}`);
+        console.error(`GET subjects error: ${e}`);
         res.status(500).json({ error: 'Failed to get subjects' });
     }
 })
